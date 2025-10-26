@@ -1,0 +1,26 @@
+<div class="staff-dashboard">
+  <aside class="sidebar">
+    <h3>Staff Panel</h3>
+    <ul>
+      <li><a routerLink="/profile" routerLinkActive="active">👤Profile</a></li>
+      <li><a routerLink="/calendar" routerLinkActive="active">🗓️ Calendar View</a></li>
+      <li><a routerLink="/view-status" routerLinkActive="active">📊 Status Dashboard</a></li>
+    </ul>
+    <button class="logout-btn" routerLink="/">🚪 Logout</button>
+  </aside>
+
+  <main class="main-content">
+    <header>
+      <h2>Welcome, {{ staffName }}</h2>
+      <p>Manage appointments and schedules efficiently.</p>
+      <div class="divider-line"></div>
+    </header>
+
+    <section class="quick-actions">
+      <button routerLink="/staff/appointments">View All Appointments</button>
+      <button routerLink="/staff/appointments/new">Create New Appointment</button>
+    </section>
+
+    <router-outlet></router-outlet>
+  </main>
+</div>

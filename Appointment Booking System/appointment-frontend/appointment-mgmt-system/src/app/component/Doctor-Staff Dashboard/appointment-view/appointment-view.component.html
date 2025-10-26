@@ -1,0 +1,14 @@
+<div *ngIf="appointment as a" class="card">
+    <h2>Appointment #{{ a.id }}</h2>
+    <p><b>Patient:</b> {{ a.patientName }} (ID: {{ a.patientId }})</p>
+    <p><b>Doctor:</b> {{ a.doctorName }} (ID: {{ a.doctorId }})</p>
+    <p><b>Start:</b> {{ a.startTime | date:'short' }}</p>
+    <p><b>End:</b> {{ a.endTime   | date:'short' }}</p>
+    <p><b>Status:</b> {{ a.status }}</p>
+    <p><b>Notes:</b> {{ a.notes || '-' }}</p>
+  
+    <div class="actions">
+      <button (click)="edit()">Edit</button>
+      <button (click)="delete()">Delete</button>
+    </div>
+  </div>

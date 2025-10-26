@@ -1,0 +1,8 @@
+:host { display:block; padding:1rem; }
+h2 { margin-bottom:1rem; color:#2c3e50; }
+button { background:#007bff; color:#fff; border:none; border-radius:5px; padding:6px 12px; cursor:pointer; margin-bottom:.75rem; }
+button:hover { background:#0056b3; }
+table { width:100%; border-collapse:collapse; background:#fff; box-shadow:0 2px 4px rgba(0,0,0,.05); border-radius:8px; overflow:hidden; }
+th, td { padding:10px 12px; text-align:left; border-bottom:1px solid #eaeaea; }
+th { background:#f9fafb; font-weight:600; }
+tr:hover { background:#f1f7ff; }

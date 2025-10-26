@@ -1,0 +1,23 @@
+<form [formGroup]="form" (ngSubmit)="submit()">
+    <label>Patient ID
+      <input type="number" formControlName="patientId" />
+    </label>
+  
+    <label>Doctor ID
+      <input type="number" formControlName="doctorId" />
+    </label>
+  
+    <label>Start Time
+      <input type="datetime-local" formControlName="startTime" />
+    </label>
+  
+    <label>End Time
+      <input type="datetime-local" formControlName="endTime" />
+    </label>
+  
+    <label>Notes
+      <textarea formControlName="notes"></textarea>
+    </label>
+  
+    <button type="submit">Save</button>
+  </form>

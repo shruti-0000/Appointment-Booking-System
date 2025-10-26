@@ -1,0 +1,21 @@
+<h2>Staff Appointments</h2>
+<button (click)="create()">+ New Appointment</button>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th><th>Patient</th><th>Doctor</th><th>Start</th><th>End</th><th>Status</th><th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let a of appointments">
+      <td>{{a.id}}</td>
+      <td>{{a.patientName}}</td>
+      <td>{{a.doctorName}}</td>
+      <td>{{a.startTime | date:'short'}}</td>
+      <td>{{a.endTime | date:'short'}}</td>
+      <td>{{a.status}}</td>
+      <td><button (click)="view(a.id)">View</button></td>
+    </tr>
+  </tbody>
+</table>
